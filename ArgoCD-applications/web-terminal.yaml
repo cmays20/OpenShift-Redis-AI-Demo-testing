@@ -9,7 +9,7 @@ spec:
   project: default
   source:
     path: Operators/WebTerminal/operator
-    repoURL: 'https://github.com/cmays20/OpenShift-Redis-AI-Demo.git'
+    repoURL: 'https://github.com/cmays20/OpenShift-Redis-AI-Demo-testing.git'
     targetRevision: HEAD
   syncPolicy:
     automated:

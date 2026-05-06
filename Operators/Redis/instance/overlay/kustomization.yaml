@@ -12,8 +12,8 @@ patches:
     patch: |-
       - op: replace
         path: /spec/commonName
-        value: '*.apps.mays-demo.sandbox3060.opentlc.com'
+        value: '*.apps.mays-demo.sandbox1116.opentlc.com'
       - op: replace
         path: /spec/dnsNames/0
-        value: '*.apps.mays-demo.sandbox3060.opentlc.com'
+        value: '*.apps.mays-demo.sandbox1116.opentlc.com'
 
