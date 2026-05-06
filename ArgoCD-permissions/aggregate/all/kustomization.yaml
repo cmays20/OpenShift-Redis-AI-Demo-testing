@@ -1,0 +1,8 @@
+resources:
+  - ../../cert-manager
+  - ../../odf
+  - ../../keycloak
+  - ../../nfd
+  - ../../nvidia
+  - ../../rhoai
+  - ../../service-mesh
