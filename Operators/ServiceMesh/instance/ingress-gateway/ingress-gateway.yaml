@@ -12,6 +12,7 @@ spec:
         inject.istio.io/templates: gateway
       labels:
         istio: ingressgateway
+        istio.io/rev: default
         sidecar.istio.io/inject: "true"
     spec:
       containers:
