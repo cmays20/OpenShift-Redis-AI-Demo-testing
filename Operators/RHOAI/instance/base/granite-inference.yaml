@@ -1,0 +1,40 @@
+apiVersion: serving.kserve.io/v1beta1
+kind: InferenceService
+metadata:
+  annotations:
+    security.opendatahub.io/enable-auth: 'false'
+    opendatahub.io/hardware-profile-resource-version: '453279'
+    openshift.io/description: ''
+    openshift.io/display-name: granite-embedding-english-r2
+    serving.kserve.io/deploymentMode: RawDeployment
+    opendatahub.io/hardware-profile-namespace: redhat-ods-applications
+    opendatahub.io/hardware-profile-name: default-profile
+    opendatahub.io/connections: granite-embedding-english-r2
+    opendatahub.io/model-type: generative
+  name: granite-embedding-english-r2
+  namespace: rag
+  labels:
+    networking.kserve.io/visibility: exposed
+    opendatahub.io/dashboard: 'true'
+spec:
+  predictor:
+    automountServiceAccountToken: false
+    deploymentStrategy:
+      type: RollingUpdate
+    imagePullSecrets:
+      - name: granite-embedding-english-r2
+    maxReplicas: 1
+    minReplicas: 1
+    model:
+      modelFormat:
+        name: vLLM
+      name: ''
+      resources:
+        limits:
+          cpu: '2'
+          memory: 4Gi
+        requests:
+          cpu: '1'
+          memory: 2Gi
+      runtime: granite-embedding-english-r2
+      storageUri: 'oci://quay.io/redhat-ai-services/modelcar-catalog:granite-embedding-english-r2'
