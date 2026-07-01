@@ -6,4 +6,3 @@ resources:
   - ../../nvidia
   - ../../rhoai
   - ../../service-mesh
-  - ../../vault
